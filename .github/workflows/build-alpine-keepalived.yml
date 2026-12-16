@@ -12,7 +12,7 @@ on:
       - '.github/workflows/build-alpine-keepalived.yml'
 
 env:
-  DOCKERHUB_USERNAME: your_dockerhub_username
+  DOCKERHUB_USERNAME: DOCKER_USER
   IMAGE_NAME: alpine-keepalived
 
 jobs:
